@@ -1,0 +1,10 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "username": "gianmarco",
+    "password_hash": "43c7f47090a7225a6da84c491e44971211e4ee47aee683b9be242f6d48d08b8a",
+    "name": "Gianmarco",
+    "currency": "EUR",
+    "role": "admin"
+  }
+]
